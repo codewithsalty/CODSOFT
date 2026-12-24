@@ -1,5 +1,5 @@
 
-import random
+import secrets
 import string
 
 def generate_password(length, include_upper, include_lower, include_digits, include_symbols):
@@ -19,11 +19,7 @@ def generate_password(length, include_upper, include_lower, include_digits, incl
     return None
 
 
-  password_list = list(characters)
-  random.shuffle(password_list)
-
-
-  password = ''.join(password_list[:length])
+  password = ''.join(secrets.choice(characters) for _ in range(length))
   return password
 
 while True:

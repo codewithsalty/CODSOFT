@@ -1,5 +1,5 @@
 import tkinter as tk
-from tkinter import ttk
+from tkinter import messagebox, ttk
 
 
 def add_task():
@@ -10,7 +10,7 @@ def add_task():
     task_entry.delete(0, tk.END)
   else:
 
-    tk.messagebox.showinfo("Error", "Please enter a task.")
+    messagebox.showinfo("Error", "Please enter a task.")
 
 
 def list_update():
@@ -26,7 +26,7 @@ def delete_task():
     list_update()
   except IndexError:
 
-    tk.messagebox.showinfo("Error", "Please select a task to delete.")
+    messagebox.showinfo("Error", "Please select a task to delete.")
 
 
 window = tk.Tk()

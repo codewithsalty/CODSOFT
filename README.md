@@ -2,9 +2,9 @@
 
 Three beginner projects from my CodSoft Python internship.
 
-<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
+<br/>
 
-## The tasks
+<h3><img src="assets/readme/s-tasks.svg" width="100%" alt="The tasks"/></h3>
 
 | Task | File | What it does |
 |---|---|---|
@@ -12,7 +12,9 @@ Three beginner projects from my CodSoft Python internship.
 | **Passwords** | [`passwordgen.py`](passwordgen.py) | Random passwords from the character types you pick |
 | **To-do list** | [`todolist.py`](todolist.py) | Add and delete tasks in a small window |
 
-## Run it
+<br/>
+
+<h3><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></h3>
 
 ```bash
 git clone https://github.com/codewithsalty/CODSOFT.git
@@ -23,6 +25,10 @@ python todolist.py
 ```
 
 Everything uses the standard library. On Linux you may need `sudo apt install python3-tk`.
+
+<br/>
+
+<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
 
 <p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python and Tkinter"/></p>
 
